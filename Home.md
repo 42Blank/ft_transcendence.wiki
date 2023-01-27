@@ -68,7 +68,21 @@
 
 ### 백엔드
 
-// 여기서 정하면 됩니다
+- 파일 하나
+  - export 웬만하면 하나
+  - 클래스 하나, 함수 하나, type 하나씩 만 들어가도록 하는게 "권고" 사항
+  - 클래스인데 param type같은건 같이 export 해도 괜찮
+```
+export type Param = {
+  name: string;
+}
+
+export function hello(option: Param) {...}
+```
+
+- 클래스
+- 함수
+
 
 ---- 
 
